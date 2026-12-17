@@ -92,7 +92,7 @@
         "phpunit/phpunit": "*",
         "rector/rector": "*",
         "symfony/browser-kit": "8.1.*",
-        "symfony/css-selector": "8.1.*",
+        "symfony/css-selector": "8.2.*",
         "symfony/phpunit-bridge": "*"
     }
 }
